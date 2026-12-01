@@ -2204,5 +2204,129 @@
         "tipo": "Crédito",
         "saldo": 161780.23,
         "anexos": []
+    },
+    {
+        "id": 121,
+        "data": "2026-11-30",
+        "descricao": "Material Roca",
+        "categoria": "Material",
+        "valor": -172.74,
+        "tipo": "Débito",
+        "saldo": 161607.49,
+        "anexos": [            
+            {
+                "id": 1,
+                "nome": "Boleto",
+                "url": "/anexos/Boleto 4082833 - Vencimento 30-11-2026.pdf"
+            },
+            {
+                "id": 2,
+                "nome": "Orçamento",
+                "url": "/anexos/WhatsApp Image 2026-11-26 at 14.38.10.jpeg"
+            },
+            {
+                "id": 3,
+                "nome": "Comprovante de Pagamento",
+                "url": "/anexos/ComprovantePagamento9000.pdf"
+            }
+        ]
+    },
+    {
+        "id": 122,
+        "data": "2026-11-30",
+        "descricao": "Material Roca*",
+        "categoria": "Material",
+        "valor": -7988.12,
+        "tipo": "Débito",
+        "saldo": 153619.37,
+        "anexos": [            
+            {
+                "id": 1,
+                "nome": "Boleto",
+                "url": "/anexos/Boleto 4082833 - Vencimento 30-11-2026.pdf"
+            },
+            {
+                "id": 2,
+                "nome": "Orçamento",
+                "url": "/anexos/WhatsApp Image 2026-11-26 at 14.38.10.jpeg"
+            },
+            {
+                "id": 3,
+                "nome": "Comprovante de Pagamento",
+                "url": "/anexos/ComprovantePagamento9000.pdf"
+            }
+        ]
+    },
+    {
+        "id": 123,
+        "data": "2026-11-30",
+        "descricao": "Material Roca",
+        "categoria": "Material",
+        "valor": -1552.56,
+        "tipo": "Débito",
+        "saldo": 152066.81,
+        "anexos": [            
+            {
+                "id": 1,
+                "nome": "Boleto",
+                "url": "/anexos/Boleto 4082834 - Vencimento 07-12-2026.pdf"
+            },
+            {
+                "id": 2,
+                "nome": "Orçamento",
+                "url": "/anexos/WhatsApp Image 2026-11-26 at 14.37.15.jpeg"
+            },
+            {
+                "id": 3,
+                "nome": "Comprovante de Pagamento",
+                "url": "/anexos/ComprovantePagamento2788.pdf"
+            }
+        ]
+    },
+    {
+        "id": 124,
+        "data": "2026-11-30",
+        "descricao": "Material Roca*",
+        "categoria": "Material",
+        "valor": -919.76,
+        "tipo": "Débito",
+        "saldo": 151147.05,
+        "anexos": [            
+            {
+                "id": 1,
+                "nome": "Boleto",
+                "url": "/anexos/Boleto 4082834 - Vencimento 07-12-2026.pdf"
+            },
+            {
+                "id": 2,
+                "nome": "Orçamento",
+                "url": "/anexos/WhatsApp Image 2026-11-26 at 14.37.15.jpeg"
+            },
+            {
+                "id": 3,
+                "nome": "Comprovante de Pagamento",
+                "url": "/anexos/ComprovantePagamento2788.pdf"
+            }
+        ]
+    },
+    {
+        "id": 125,
+        "data": "2026-12-01",
+        "descricao": "Rendimentos 100% CDI",
+        "categoria": "Rendimentos",
+        "valor": 1094.85,
+        "tipo": "Crédito",
+        "saldo": 152241.90,
+        "anexos": []
+    },
+    {
+        "id": 126,
+        "data": "2026-12-01",
+        "descricao": "Aporte Mensal",
+        "categoria": "Aporte",
+        "valor": 9000,
+        "tipo": "Crédito",
+        "saldo": 161241.90,
+        "anexos": []
     }
 ]
