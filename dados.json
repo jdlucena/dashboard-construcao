@@ -2328,5 +2328,26 @@
         "tipo": "Crédito",
         "saldo": 161241.90,
         "anexos": []
+    },
+    {
+        "id": 127,
+        "data": "2026-12-02",
+        "descricao": "Companhia do Aço",
+        "categoria": "Material",
+        "valor": -805.90,
+        "tipo": "Débito",
+        "saldo": 160436.00,
+        "anexos": [            
+            {
+                "id": 1,
+                "nome": "Recibo",
+                "url": "/anexos/2C pix.pdf"
+            },
+            {
+                "id": 2,
+                "nome": "Comprovante de Pagamento",
+                "url": "/anexos/WhatsApp Image 2026-12-02 at 11.02.30.jpeg"
+            }
+        ]
     }
 ]
