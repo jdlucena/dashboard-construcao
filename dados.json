@@ -2349,5 +2349,36 @@
                 "url": "/anexos/WhatsApp Image 2026-12-02 at 11.02.30.jpeg"
             }
         ]
+    },
+    {
+        "id": 128,
+        "data": "2026-12-03",
+        "descricao": "Cicero Germano Alves",
+        "categoria": "Mão de Obra",
+        "valor": -2500.00,
+        "tipo": "Débito",
+        "saldo": 157936.00,
+        "anexos": [
+            {
+                "id": 1,
+                "nome": "Recibo",
+                "url": "/anexos/GERMANO ALVES25000312.pdf"
+            },
+            {
+                "id": 2,
+                "nome": "Comprovante de Pagamento",
+                "url": "/anexos/WhatsApp Image 2026-12-03 at 17.32.38.jpeg"
+            }
+        ]
+    },
+    {
+        "id": 129,
+        "data": "2026-12-04",
+        "descricao": "Resgate Ações - EGIE3",
+        "categoria": "Aporte",
+        "valor": 8395.83,
+        "tipo": "Crédito",
+        "saldo": 166331.83,
+        "anexos": []
     }
 ]
