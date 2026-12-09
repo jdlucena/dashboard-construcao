@@ -2380,5 +2380,67 @@
         "tipo": "Crédito",
         "saldo": 166331.83,
         "anexos": []
+    },
+    {
+        "id": 130,
+        "data": "2026-12-08",
+        "descricao": "Aporte Priscilla (bônus)",
+        "categoria": "Aporte",
+        "valor": 7500,
+        "tipo": "Crédito",
+        "saldo": 173831.83,
+        "anexos": []
+    },
+    {
+        "id": 131,
+        "data": "2026-12-09",
+        "descricao": "Materiais Diversos da Casa Tem Home",
+        "categoria": "Material",
+        "valor": -310.94,
+        "tipo": "Débito",
+        "saldo": 173520.89,
+        "anexos": [            
+            {
+                "id": 1,
+                "nome": "Boleto",
+                "url": "/anexos/boleto_361578.pdf"
+            },
+            {
+                "id": 2,
+                "nome": "Nota Fiscal",
+                "url": "/anexos/24261144944974000107550110001040671267479740-nfe.pdf"
+            },
+            {
+                "id": 3,
+                "nome": "Comprovante de Pagamento",
+                "url": "/anexos/ComprovantePagamento310.pdf"
+            }
+        ]
+    },
+    {
+        "id": 132,
+        "data": "2026-12-09",
+        "descricao": "Materiais Diversos da Casa Tem Home",
+        "categoria": "Material",
+        "valor": -412.59,
+        "tipo": "Débito",
+        "saldo": 173108.30,
+        "anexos": [            
+            {
+                "id": 1,
+                "nome": "Boleto",
+                "url": "/anexos/NF104453.pdf"
+            },
+            {
+                "id": 2,
+                "nome": "Nota Fiscal",
+                "url": "/anexos/NF104453.pdf"
+            },
+            {
+                "id": 3,
+                "nome": "Comprovante de Pagamento",
+                "url": "/anexos/Comprovante412.pdf"
+            }
+        ]
     }
 ]
