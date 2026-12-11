@@ -2442,5 +2442,26 @@
                 "url": "/anexos/Comprovante412.pdf"
             }
         ]
+    },
+    {
+        "id": 133,
+        "data": "2026-12-10",
+        "descricao": "Aluguel da Casa em Macaíba",
+        "categoria": "Mão de Obra",
+        "valor": -250.00,
+        "tipo": "Débito",
+        "saldo": 172858.30,
+        "anexos": [
+            {
+                "id": 1,
+                "nome": "Conversa",
+                "url": "/anexos/Captura de tela 2026-12-11 132545.png"
+            },
+            {
+                "id": 2,
+                "nome": "Comprovante de Pagamento",
+                "url": "/anexos/WhatsApp Image 2026-12-10 at 10.09.19.jpeg"
+            }
+        ]
     }
 ]
