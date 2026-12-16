@@ -2587,5 +2587,47 @@
         "tipo": "Crédito",
         "saldo": 168333.43,
         "anexos": []
+    },
+    {
+        "id": 140,
+        "data": "2026-12-16",
+        "descricao": "Frete Banheira*",
+        "categoria": "Frete",
+        "valor": -400.00,
+        "tipo": "Débito",
+        "saldo": 167933.43,
+        "anexos": [
+            {
+                "id": 1,
+                "nome": "Conversa",
+                "url": "/anexos/Captura de tela 2026-12-16 115926.png"
+            },
+            {
+                "id": 2,
+                "nome": "Comprovante de Pagamento - Frete",
+                "url": "/anexos/WhatsApp Image 2026-12-16 at 11.38.30.jpeg"
+            }
+        ]
+    },
+    {
+        "id": 141,
+        "data": "2026-12-16",
+        "descricao": "Material Roca",
+        "categoria": "Material",
+        "valor": -514.88,
+        "tipo": "Débito",
+        "saldo": 167418.55,
+        "anexos": [            
+            {
+                "id": 1,
+                "nome": "Boleto",
+                "url": "/anexos/Boleto 4082841 - Vencimento 29-12-2026.pdf"
+            },
+            {
+                "id": 2,
+                "nome": "Comprovante de Pagamento",
+                "url": "/anexos/ComprovantePagamento41466.pdf"
+            }
+        ]
     }
 ]
