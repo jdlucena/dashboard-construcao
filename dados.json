@@ -2577,5 +2577,15 @@
         "tipo": "Débito",
         "saldo": 164833.43,
         "anexos": []
+    },
+    {
+        "id": 139,
+        "data": "2026-12-16",
+        "descricao": "Aporte Priscilla",
+        "categoria": "Aporte",
+        "valor": 3500.00,
+        "tipo": "Crédito",
+        "saldo": 168333.43,
+        "anexos": []
     }
 ]
